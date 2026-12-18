@@ -1,4 +1,4 @@
-# Student Guide: Setting Up MFA with Google Authenticator
+# Student Guide: Setting Up a Google Account with MFA using Google Authenticator
 
 This guide walks you through setting up Multi-Factor Authentication (MFA) for your Loyalist College Microsoft 365 account using **Google Authenticator**, including how to create a Google account with your college email (if you don't already have one) and back up your codes so you don't lose access if you change phones.
 
