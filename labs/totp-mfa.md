@@ -20,7 +20,7 @@ If you already have a personal Google account, you can skip directly to **Part 2
 
 6. Check your Loyalist College email inbox for a verification email from Google, copy the **6-digit verification code**, enter it into the sign-up page, and click **Next**.
 
-7. Create a **strong, unique password** for your Google account (do not reuse your myLoyalist password) and click **Next**.
+7. Create a **strong, unique password** for your Google account (it is recommended to not reuse your myLoyalist password) and click **Next**.
 
 8. Follow the remaining prompts to add a recovery phone number (recommended) and accept Google's **Privacy and Terms**.
 
@@ -48,6 +48,8 @@ Before connecting your college account, install the app and make sure your codes
 
 > **Why this matters:** With Google Account sync enabled, if you lose, break, or upgrade your phone, you can simply install Google Authenticator on your new device, sign in to the same Google account, and all your verification codes will reappear automatically.
 
+![mfa-backup](../images/backup.jpg)
+
 ## Part 3: Access Microsoft Security Info from myLoyalist
 
 For the easiest setup, complete this section on a **laptop or desktop computer** while keeping your phone in hand.
@@ -62,6 +64,8 @@ For the easiest setup, complete this section on a **laptop or desktop computer**
 4. Navigate to the Microsoft Security Info page:
    <https://mysignins.microsoft.com/security-info>
 
+![microsoft-sign-in-methods](../images/loyalist-microsoft-sign-in-methods.PNG)
+
 ## Part 4: Add Google Authenticator as a TOTP Method
 
 By default, Microsoft encourages using the Microsoft Authenticator app, so you will need to tell it you want to use a **different authenticator app**.
@@ -74,7 +78,7 @@ By default, Microsoft encourages using the Microsoft Authenticator app, so you w
 
 4. Click **Next** on the "Set up your account" screen.
 
-5. A **QR code** will now appear on your computer screen. Leave this screen open.
+5. A **QR code** will now appear on your computer screen. Leave this screen open and proceed to the next section to scan the code.
 
 ## Part 5: Scan the QR Code & Verify
 
@@ -107,6 +111,43 @@ If you have another method already set up (like SMS text messages), you can set 
 2. Select **App based authentication or hardware token - code**.
 
 3. Click **Confirm**.
+
+## Part 7: Sign Out and Test Your TOTP MFA Code
+
+To make sure your new MFA setup works properly—and to prepare for your live demonstration—sign out of myLoyalist and sign back in using Google Authenticator:
+
+1. Go back to the myLoyalist portal:
+   <https://azureloyalistcollege.sharepoint.com/sites/myLoyalist/SitePages/myApps.aspx>
+
+2. Click your **profile icon / initials** in the top-right corner of the page and select **Sign out**.
+
+   * *Tip: Close the browser tab or open an **Incognito / Private** window to ensure your session is completely cleared before testing.*
+
+3. Open <https://azureloyalistcollege.sharepoint.com/sites/myLoyalist/SitePages/myApps.aspx> again.
+
+4. Enter your **`@loyalistcollege.com`** email address and click **Next**, then enter your password and click **Sign in**.
+
+5. When prompted for your verification code:
+
+   * Open **Google Authenticator** on your phone and find your Loyalist College entry.
+
+   * Enter the current **6-digit code** into the Microsoft prompt and click **Verify**.
+
+   * *Note: If Microsoft prompts you with a different MFA method (such as SMS or Microsoft Authenticator), click **I can't use my Microsoft Authenticator app right now** or **Sign in another way**, and select **Use a verification code**. This can be changed so Google Authenticator is the default MFA device by following Part 6.*
+
+![loyalist-mfa-sign-in](../images/loyalist-mfa-sign-in.PNG)
+
+6. Confirm that you are successfully signed in and can see your **myLoyalist** apps dashboard.
+
+## Troubleshooting & Tips
+
+* **Time Sync Issues:** TOTP (Time-based One-Time Password) codes rely on your phone's clock being accurate. Make sure your phone's **Date & Time** settings are set to **Set Automatically**.
+
+* **Code Expired:** Each code refreshes every 30 seconds. If the circle timer next to your code is almost empty, wait for the next 6-digit code before typing it in.
+
+* **Setting Up on a Phone Only:** If you don't have a computer nearby, select **Can't scan image?** on the Microsoft QR code screen to copy the Secret Key, then open Google Authenticator → **+** → **Enter a setup key**, and paste it in.
+
+* **Keep a Backup Method:** Consider also adding a phone number (SMS) in the Security Info portal as a secondary backup in case your primary device is unavailable.
 
 ## Troubleshooting & Tips
 
