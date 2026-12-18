@@ -149,16 +149,6 @@ To make sure your new MFA setup works properly—and to prepare for your live de
 
 * **Keep a Backup Method:** Consider also adding a phone number (SMS) in the Security Info portal as a secondary backup in case your primary device is unavailable.
 
-## Troubleshooting & Tips
-
-* **Time Sync Issues:** TOTP (Time-based One-Time Password) codes rely on your phone's clock being accurate. Make sure your phone's **Date & Time** settings are set to **Set Automatically**.
-
-* **Code Expired:** Each code refreshes every 30 seconds. If the circle timer next to your code is almost empty, wait for the next 6-digit code before typing it in.
-
-* **Setting Up on a Phone Only:** If you don't have a computer nearby, select **Can't scan image?** on the Microsoft QR code screen to copy the Secret Key, then open Google Authenticator → **+** → **Enter a setup key**, and paste it in.
-
-* **Keep a Backup Method:** Consider also adding a phone number (SMS) in the Security Info portal as a secondary backup in case your primary device is unavailable.
-
 ## Assignment Marking Rubric
 
 | Criterion | Weight | Description / Expectations |
